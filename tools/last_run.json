@@ -1,0 +1,134 @@
+{
+ "city_left_out": [
+  "https://www.orlando.gov/Events/Orlando-Main-Streets-Holiday-Window-Decorating-Contest (no place)",
+  "https://www.orlando.gov/Events/Black-History-Month-Call-for-Artists (no place)",
+  "https://www.orlando.gov/Events/Holidays-in-Heritage-Square-2026-Projection (no place)",
+  "https://www.orlando.gov/Events/2027-Dr.-Martin-Luther-King-Vigil-and-March (no place)",
+  "https://www.orlando.gov/Events/City-Council-Meeting (no place)",
+  "https://www.orlando.gov/Events/Mayor-Buddys-Book-Club-JanuaryFebruary-2027 (no place)",
+  "https://www.orlando.gov/Events/2027-Orlando-Magic-5k-Kids-Run-Presented-by-AdventHealth (no place)",
+  "https://www.orlando.gov/Events/Mayor-Buddys-Book-Club-MarchApril-2027 (no place)",
+  "https://www.orlando.gov/Events/Mayor-Buddys-Book-Club-Reading-Challenge-2026 (no place)"
+ ],
+ "ocls_branches": {
+  "Alafaya Branch": {
+   "addr": "12000 E. Colonial Drive, Orlando, FL 32826",
+   "city": "Orlando",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/alafaya-branch/"
+  },
+  "Chickasaw Branch": {
+   "addr": "870 N. Chickasaw Trail, Orlando, FL 32825",
+   "city": "Orlando",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/chickasaw-branch/"
+  },
+  "Eatonville Branch": {
+   "addr": "200 E. Kennedy Blvd., Eatonville, FL 32751",
+   "city": "Eatonville",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/eatonville-branch/"
+  },
+  "Fairview Shores Branch": {
+   "addr": "902 Lee Road, Suite 26, Orlando, FL 32810",
+   "city": "Orlando",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/fairview-shores-branch/"
+  },
+  "Hiawassee Branch": {
+   "addr": "7391 W. Colonial Drive, Orlando, FL 32818",
+   "city": "Orlando",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/hiawassee-branch/"
+  },
+  "Horizon West Branch": {
+   "addr": "4657 Hamlin Groves Trail, Winter Garden, FL 34787",
+   "city": "Winter Garden",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/horizon-west-branch/"
+  },
+  "Melrose Center": {
+   "addr": "101 E. Central Blvd., Orlando, FL 32801",
+   "city": "Orlando",
+   "nb": "Central Business District",
+   "nbHow": "address",
+   "url": "https://ocls.org/locations-hours/melrose-center/"
+  },
+  "North Orange Branch": {
+   "addr": "1211 E. Semoran Blvd., Apopka, FL 32703",
+   "city": "Apopka",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/north-orange-branch/"
+  },
+  "Orlando Public Library": {
+   "addr": "101 E. Central Blvd., Orlando, FL 32801",
+   "city": "Orlando",
+   "nb": "Central Business District",
+   "nbHow": "address",
+   "url": "https://ocls.org/locations-hours/orlando-public-library/"
+  },
+  "South Creek Branch": {
+   "addr": "1702 Deerfield Blvd., Orlando, FL 32837",
+   "city": "Orlando",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/south-creek-branch/"
+  },
+  "South Trail Branch": {
+   "addr": "4600 S. Orange Blossom Trail, Orlando, FL 32839",
+   "city": "Orlando",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/south-trail-branch/"
+  },
+  "Southeast Branch": {
+   "addr": "5575 S. Semoran Blvd., Orlando, FL 32822",
+   "city": "Orlando",
+   "nb": "Countryside",
+   "nbHow": "address",
+   "url": "https://ocls.org/locations-hours/southeast-branch/"
+  },
+  "Southwest Branch": {
+   "addr": "7255 Della Drive, Orlando, FL 32819",
+   "city": "Orlando",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/southwest-branch/"
+  },
+  "Washington Park Branch": {
+   "addr": "5151 Raleigh St., Suite A, Orlando, FL 32811",
+   "city": "Orlando",
+   "nb": "Timberleaf",
+   "nbHow": "address",
+   "url": "https://ocls.org/locations-hours/washington-park-branch/"
+  },
+  "West Oaks Branch and Genealogy Center": {
+   "addr": "1821 E. Silver Star Road, Ocoee, FL 34761",
+   "city": "Ocoee",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/west-oaks-branch/"
+  },
+  "Windermere Branch": {
+   "addr": "530 Main St., Windermere, FL 34786",
+   "city": "Windermere",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/windermere-branch/"
+  },
+  "Winter Garden Branch": {
+   "addr": "805 E. Plant St., Winter Garden, FL 34787",
+   "city": "Winter Garden",
+   "nb": null,
+   "nbHow": null,
+   "url": "https://ocls.org/locations-hours/winter-garden-branch/"
+  }
+ }
+}
