@@ -56,14 +56,12 @@ Terms of use and robots.txt were checked on 2026-12-23. Each event card links to
 - Every run writes `tools/last_run.json`: which events were left out and why.
 
 ### Run it every day
-Add a cron job (macOS or Linux), for example at 5:15 every morning:
+On GitHub, `.github/workflows/refresh-events.yml` runs the script every morning at 10:30 UTC (5:30 AM Orlando, 6:30 AM in daylight saving time), 30 minutes after the dashboard's closures refresh. It downloads the public `orlando-dashboard` repository next to this one for the neighborhood boundaries and closures, and commits `events.js` and `tools/last_run.json` when they change, which republishes the site. To run it by hand, open the repository's Actions tab, choose "Refresh events" and select "Run workflow".
 
-    15 5 * * *  cd "/path/to/orlando-events" && /usr/bin/python3 tools/build_events.py >> tools/build.log 2>&1
-
-A run takes about 5 minutes, because the script waits a second between requests to be polite to the source sites.
+To run it on your own computer instead, keep `orlando-dashboard/` next to this folder and run `python3 tools/build_events.py` from here. A run takes about 5 to 7 minutes, because the script waits a second between requests to be polite to the source sites.
 
 ## How AI was used
-An AI system (Claude by Anthropic) researched the sources' terms, wrote the build script and the page, and drafted the Spanish, Haitian Creole and Portuguese text. The daily script is rules-based: it copies details only from each source's own text, so it can't make up a date, time or place. Event titles and descriptions are shown in English, as the source wrote them, and marked `lang="en"`. The translations are drafts that need review by native speakers; the page says so.
+An AI system (Claude by Anthropic) researched the sources' terms, wrote the build script and the page, and drafted the Spanish, Haitian Creole and Portuguese text. The daily script, run every morning by GitHub, is rules-based and doesn't use AI: it copies details only from each source's own text, so it can't make up a date, time or place. Event titles and descriptions are shown in English, as the source wrote them, and marked `lang="en"`. The translations are drafts that need review by native speakers; the page says so.
 
 ## Files
 - `index.html`, `styles.css`, `app.js`: the page
