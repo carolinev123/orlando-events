@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orlando Community Events (unofficial prototype)</title>
+<meta name="description" content="Unofficial prototype: community events in Orlando neighborhoods, from public listings that allow reuse. Not a City of Orlando website.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to main content</a>
+<header>
+<div class="proto-banner" role="note">
+  <div class="wrap">
+    <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3 2 21h20L12 3zm0 6v5m0 3v.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <p data-i18n="banner">Unofficial prototype. This is not a City of Orlando website.</p>
+  </div>
+</div>
+<div class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span><span class="brand-name" data-i18n="siteName">Orlando Community Events</span>
+      <span class="brand-sub" data-i18n="siteSub">Companion to the Orlando Community Dashboard</span></span>
+    </a>
+    <div class="lang">
+      <label for="lang-select" data-i18n="language">Language</label>
+      <select id="lang-select">
+        <option value="en" lang="en">English</option>
+        <option value="es" lang="es">Español</option>
+        <option value="ht" lang="ht">Kreyòl ayisyen</option>
+        <option value="pt" lang="pt">Português</option>
+      </select>
+    </div>
+  </div>
+</div>
+<div id="draft-note" class="draft-note" role="note" hidden></div>
+</header>
+<main id="main" tabindex="-1">
+  <div id="view" class="wrap"></div>
+</main>
+<footer class="site-footer">
+  <div class="wrap" id="footer"></div>
+</footer>
+<div id="live" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+<script src="events.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
