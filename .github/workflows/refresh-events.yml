@@ -1,0 +1,54 @@
+# Every morning, download events from the approved public sources and publish them.
+# Runs tools/build_events.py (rules-based, no AI). It needs the dashboard's neighborhood
+# boundaries and closures, so it also downloads the public orlando-dashboard repository next to this one.
+# Commits events.js and tools/last_run.json only if they changed. If a source fails, the script keeps
+# that source's last good copy.
+name: Refresh events
+
+on:
+  schedule:
+    - cron: "30 10 * * *"  # 30 minutes after the closures refresh, so street closure links are current
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-events
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: orlando-events
+
+      - name: Get the dashboard's neighborhood boundaries and closures
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository_owner }}/orlando-dashboard
+          path: orlando-dashboard
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download current events
+        working-directory: orlando-events
+        run: python3 tools/build_events.py
+
+      - name: Publish if anything changed
+        working-directory: orlando-events
+        run: |
+          if git diff --quiet -- events.js tools/last_run.json; then
+            echo "No changes to publish."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add events.js tools/last_run.json
+          git commit -m "Refresh events"
+          git push
